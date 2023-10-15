@@ -11,6 +11,7 @@
 | 5            | Calidad           | Diseñar y ejecutar pruebas unitarias y manuales de calidad para todas las funcionalidades desarrolladas |
 
 ## Metodologia de trabajo
+
 **Objetivo**:
 La metodología de trabajo tiene como objetivo establecer un marco que facilite la gestión eficiente del equipo para alcanzar nuestros propósitos en el proyecto. A través de esta metodología, pretendemos establecer una estructura que promueva la colaboración, comunicación efectiva, toma de decisiones consensuadas y el abordaje de posibles obstáculos de manera oportuna.
 
