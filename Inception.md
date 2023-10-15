@@ -28,7 +28,7 @@ Todos los lunes a las 7:00 pm
 | HU04  |  Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Santiago Sierra Rassa |
 | HU05  |  Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Santiago Sierra Rassa |
 | HU06  |  Consultar el listado de artistas  | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | Daniel Erazo |
-| HU07  |  Consultar la información detallada de un artista  | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |Santiago Sierra Rassa |
+| HU07  |  Consultar la información detallada de un artista  | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Néstor Rodriguez |
 | HU08  |  Consultar listado de coleccionistas  | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Juan Pablo Rodríguez Morales |
 | HU09  |  Consultar la información detallada de coleccionista  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Juan Pablo Rodríguez Morales |
 | HU10  |  Crear un álbum  | Como coleccionista quiero agregar un álbum al listado | Néstor Rodríguez |
