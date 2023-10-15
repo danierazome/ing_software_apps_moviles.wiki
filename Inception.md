@@ -72,4 +72,4 @@ Todos los lunes a las 7:00 pm
 ## Tareas
 
 # Encuentros síncronos
-[Semana_1](https://drive.google.com/file/d/1Ns1FlTjWl87533qwXhbOrEkn_ZwgKtkS/view?usp=sharing)
+### [Semana_1](https://drive.google.com/file/d/1Ns1FlTjWl87533qwXhbOrEkn_ZwgKtkS/view?usp=sharing)
