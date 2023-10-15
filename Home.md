@@ -1,5 +1,8 @@
 # Integrantes
 * Daniel Erazo
+* Santiago Sierra
+* Nestor Andres Rodriguez
+* Juan Pablo Rodriguez
 
 # Proyecto
 Pese al auge de las plataformas digitales de música como iTunes o Spotify, existe un creciente grupo de personas que prefieren escuchar música en formatos tradicionales como los discos en vinilo. Es por esta razón que se quiere desarrollar una aplicación que proporcione al coleccionista aficionado la posibilidad de adquirirlos nuevos o usados, ya sea mediante compra o intercambio.
