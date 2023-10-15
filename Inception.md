@@ -1,5 +1,7 @@
 # Contrato de trabajo
 
+## Compromisos
+
 | #            | Atributo      | Acuerdo       |
 | -------------| ------------- | ------------- |
 | 1            | comunicación      | Solicitar apoyo al equipo inmdiatemante se encuentre un bloqueante |
@@ -7,6 +9,9 @@
 | 3            | colaboración      | Brindar apoyo en menos de un día |
 | 4            | colaboración      | Participar en todas la reuniones acordadas por el equipo |
 | 5            | Calidad           | Diseñar y ejecutar pruebas unitarias y manuales de calidad para todas las funcionalidades desarrolladas |
+
+## Metodologia de trabajo
+
 
 # Backlog
 
