@@ -24,15 +24,16 @@ Todos los lunes a las 7:00 pm
 | ------------- | ------------- | ------------- | -------------  |
 | HU01  |  Seleccionar tipo de usuario  | Como usuario quiero seleccionar con que tipo de usuario quiero ingresar a la app para obtener funcionalidades especificas para cada tipo usuario | Daniel Erazo |
 | HU02  |  Visualizar home visitantes  | Como usuario visitante quiero visualizar un home al inicializar la app para poder navegar en esta |  |
-| HU02  |  Visualizar home coleccionista  | Como usuario coleccionista quiero visualizar un home al inicializar la app para poder navegar en esta |  |
-| HU01  |  Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Daniel Erazo |
-| HU02  |  Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Santiago Sierra Rassa |
-| HU03  |  Consultar el listado de artistas  | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | Daniel Erazo |
-| HU04  |  Consultar la información detallada de un artista  | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |Santiago Sierra Rassa |
-| HU05  |  Consultar listado de coleccionistas  | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Juan Pablo Rodríguez Morales |
-| HU06  |  Consultar la información detallada de coleccionista  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | |
-| HU07  |  Crear un álbum  | Como coleccionista quiero agregar un álbum al listado | Daniel Erazo |
-| HU08  |  Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Santiago Sierra Rassa |
+| HU03  |  Visualizar home coleccionista  | Como usuario coleccionista quiero visualizar un home al inicializar la app para poder navegar en esta |  |
+| HU04  |  Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Daniel Erazo |
+| HU05  |  Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Santiago Sierra Rassa |
+| HU06  |  Consultar el listado de artistas  | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | Daniel Erazo |
+| HU07  |  Consultar la información detallada de un artista  | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |Santiago Sierra Rassa |
+| HU08  |  Consultar listado de coleccionistas  | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Juan Pablo Rodríguez Morales |
+| HU09  |  Consultar la información detallada de coleccionista  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | |
+| HU10  |  Crear un álbum  | Como coleccionista quiero agregar un álbum al listado |  |
+| HU11  |  Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Santiago Sierra Rassa |
+| HU12  |  Agregar musicos a una banda  | Como coleccionista quiero agregar musicos a una banda para actualizar su información | Daniel Erazo |
 
 # HU01
 ## Tareas
