@@ -1,8 +1,16 @@
 # Contrato de trabajo
 
+| #            | Atributo      | Acuerdo       |
+| -------------| ------------- | ------------- |
+| 1            | comunicación      | Solicitar apoyo al equipo inmdiatemante se encuentre un bloqueante |
+| 2            | comunicación      | Comunicar inmediatamente al equipo cambios en el plan de trabajo o funcionalidades previamente definidas  |
+| 3            | colaboración      | Brindar apoyo en menos de un día |
+| 4            | colaboración      | Participar en todas la reuniones acordadas por el equipo |
+| 5            | Calidad           | Diseñar y ejecutar pruebas unitarias y manuales de calidad para todas las funcionalidades desarrolladas |
+
 # Backlog
 
-| HU            | Descripción   | Puntos de HU  |
+| ID            | HU            | Descripción   |
 | ------------- | ------------- | ------------- |
 | HU01  |  Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
 | HU02  |  Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
