@@ -43,6 +43,10 @@ El equipo se compromete a revisar y ajustar esta metodología al final de cada i
 
 Cualquier bloqueo o dificultad que surja en el proceso de trabajo debe ser comunicado al equipo de inmediato a través de los canales de comunicación definidos anteriormente. Esto garantizará que todos estén al tanto de los obstáculos y podremos abordarlos de manera conjunta.
 
+**8. GitHub Flow:**
+
+Implementaremos el flujo de trabajo de GitHub (GitHub Flow) como método estándar para la gestión de versiones y colaboración en nuestro proyecto. Esto incluye la creación de ramas, solicitudes de extracción (pull requests), revisión de código y la integración continua. Utilizaremos GitHub como nuestra plataforma principal para el desarrollo y seguimiento de código.
+
 ## Reunion semanal Lunes
 Todos los lunes a las 7:00 pm
 
