@@ -1,4 +1,4 @@
-# Aldance
+# Alcance
 | ID            | HU            | Descripción   | Responsables   |
 | ------------- | ------------- | ------------- | -------------  |
 | HU06  |  Consultar la información detallada de coleccionista  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | |
