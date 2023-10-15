@@ -11,8 +11,36 @@
 | 5            | Calidad           | Diseñar y ejecutar pruebas unitarias y manuales de calidad para todas las funcionalidades desarrolladas |
 
 ## Metodologia de trabajo
-La metodología de trabajo busca establecer cómo se gestionará el equipo para alcanzar los propósitos. Recuerden que se pide que cada equipo establezca una franja horaria de trabajo los lunes (mínimo una hora); en esta franja horaria deben estar todos los miembros del equipo siempre. Esto hará parte de la metodología de trabajo. Los detalles frente a esa reunión como el horario específico, el medio de encuentro, harán parte de las decisiones relacionadas con la metodología del equipo.
-Otros aspectos a definir en la metodología de trabajo se relacionan con los medios de comunicación, los momentos de encuentro, la forma de tomar las decisiones, la definición de roles si estos son pertinentes, la colaboración y la división del trabajo, entre otras. Al pensar los acuerdos y la metodología de trabajo piensen en experiencias de trabajo en equipo previas y en lo que habría sido útil tener definido desde el comienzo. También supongan situaciones que se pueden presentar y cuál sería la mejor manera de abordarlas. El contrato podrán revisarlo al final de cada iteración cuando realicen la coevaluación y la retrospectiva, de manera que evalúen si es necesario hacer alguna modificación.
+**Objetivo**:
+La metodología de trabajo tiene como objetivo establecer un marco que facilite la gestión eficiente del equipo para alcanzar nuestros propósitos en el proyecto. A través de esta metodología, pretendemos establecer una estructura que promueva la colaboración, comunicación efectiva, toma de decisiones consensuadas y el abordaje de posibles obstáculos de manera oportuna.
+
+**1. Franja Horaria:**
+
+El equipo se compromete a dedicar una franja horaria a la semana para reunirse de manera sincrónica. En nuestro caso, esta franja horaria será los viernes de 6:00 a 7:00 PM, hora de Colombia (COT).
+
+**2. Encuentros Virtuales:**
+
+Las reuniones se llevarán a cabo a través de la plataforma Microsoft Teams. Se espera que todos los miembros del equipo estén presentes y participen activamente en estas sesiones.
+
+**3. Medios de Comunicación:**
+
+Para la comunicación diaria y seguimiento de tareas, utilizaremos tanto Microsoft Teams como Slack como nuestros canales de comunicación principales. Cualquier bloqueo, dificultad o mensaje relevante se comunicará a través de estos canales.
+
+**4. Toma de Decisiones:**
+
+Todas las decisiones importantes relacionadas con el proyecto se tomarán de manera colectiva. Esto implica que cada miembro del equipo debe estar de acuerdo con cada decisión. Se fomentará la discusión abierta y la búsqueda de consenso.
+
+**5. Roles:**
+
+En este proyecto, todos los miembros del equipo desempeñarán roles equivalentes. Cada miembro es igualmente responsable de las tareas y decisiones.
+
+**6. Adaptabilidad y Evaluación Continua:**
+
+El equipo se compromete a revisar y ajustar esta metodología al final de cada iteración. Durante la coevaluación y la retrospectiva, se analizará si es necesario realizar modificaciones para mejorar nuestra forma de trabajo. Esto nos permitirá adaptarnos a las necesidades cambiantes del proyecto.
+
+**7. Resolución de Problemas y Bloqueos:**
+
+Cualquier bloqueo o dificultad que surja en el proceso de trabajo debe ser comunicado al equipo de inmediato a través de los canales de comunicación definidos anteriormente. Esto garantizará que todos estén al tanto de los obstáculos y podremos abordarlos de manera conjunta.
 
 ## Reunion semanal Lunes
 Todos los lunes a las 7:00 pm
