@@ -12,6 +12,9 @@
 
 ## Metodologia de trabajo
 
+## Reunion semanal Lunes
+Todos los lunes a las 7:00 pm
+
 
 # Backlog
 
