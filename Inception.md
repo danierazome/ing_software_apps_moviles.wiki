@@ -84,5 +84,17 @@ Como usuario visitante, quiero poder navegar por el catálogo de álbumes en la 
 * Realizar pruebas unitarias para asegurarse de que la funcionalidad del catálogo de álbumes funcione correctamente.
 * Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones del catálogo de álbumes.
 
+# HU05
+
+Como usuario visitante, deseo poder ver en detalle un álbum en la aplicación móvil Android para acceder a información adicional sobre ese álbum específico. Esto debe ser presentado de manera clara y atractiva, y se deben realizar pruebas exhaustivas en Kotlin para garantizar un funcionamiento óptimo.
+
+## Tareas:
+* Diseñar una interfaz de usuario (UI) que muestre el detalle de un álbum de manera atractiva y fácil de navegar en dispositivos móviles Android.
+* Implementar la pantalla de detalle de un álbum utilizando Kotlin como lenguaje de programación.
+* Mostrar información detallada sobre el álbum seleccionado, incluyendo el nombre del álbum, el artista, la portada, la lista de canciones, la fecha de lanzamiento y una descripción.
+* Realizar pruebas unitarias exhaustivas para asegurarse de que la pantalla de detalle del álbum funcione correctamente.
+* Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones de la pantalla de detalle del álbum.
+
+
 # Encuentros síncronos
 ### [Semana_1](https://drive.google.com/file/d/1Ns1FlTjWl87533qwXhbOrEkn_ZwgKtkS/view?usp=sharing)
