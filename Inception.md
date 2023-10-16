@@ -68,8 +68,16 @@ Todos los lunes a las 7:00 pm
 | HU11  |  Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Santiago Sierra Rassa |  5 |
 | HU12  |  Agregar musicos a una banda  | Como coleccionista quiero agregar musicos a una banda para actualizar su información | Daniel Erazo |  5 |
 
-# HU01
+# HU02
+Como usuario visitante quiero visualizar un home al inicializar la app para poder navegar en esta 
 ## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
 # HU04
 
@@ -95,6 +103,19 @@ Como usuario visitante, deseo poder ver en detalle un álbum en la aplicación m
 * Realizar pruebas unitarias para asegurarse de que la pantalla de detalle del álbum funcione correctamente.
 * Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones de la pantalla de detalle del álbum.
 
+
+# HU06
+Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan 
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
+
+
 # HU11
 
 Como coleccionista, quiero tener la capacidad de agregar tracks a un álbum en la aplicación móvil Android para actualizar y enriquecer mi catálogo de música. Esto debe ser una tarea sencilla y confiable. Se deben realizar pruebas exhaustivas en Kotlin para garantizar un funcionamiento sin problemas.
@@ -108,6 +129,16 @@ Como coleccionista, quiero tener la capacidad de agregar tracks a un álbum en l
 * Realizar pruebas unitarias para asegurarse de que la funcionalidad de agregar tracks a un álbum funcione correctamente.
 * Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones de la funcionalidad de agregar tracks a un álbum.
 
+# HU12
+Como coleccionista quiero agregar músicos a una banda para actualizar su información  
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
 # Encuentros síncronos
 ### [Semana_1](https://drive.google.com/file/d/1Ns1FlTjWl87533qwXhbOrEkn_ZwgKtkS/view?usp=sharing)
