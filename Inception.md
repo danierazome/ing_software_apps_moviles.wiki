@@ -68,6 +68,17 @@ Todos los lunes a las 7:00 pm
 | HU11  |  Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Santiago Sierra Rassa |  5 |
 | HU12  |  Agregar musicos a una banda  | Como coleccionista quiero agregar musicos a una banda para actualizar su información | Daniel Erazo |  5 |
 
+# HU01
+Como usuario quiero seleccionar con que tipo de usuario quiero ingresar a la app para obtener funcionalidades especificas para cada tipo usuario 
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
+
 # HU02
 Como usuario visitante quiero visualizar un home al inicializar la app para poder navegar en esta 
 ## Tareas
@@ -106,6 +117,28 @@ Como usuario visitante, deseo poder ver en detalle un álbum en la aplicación m
 
 # HU06
 Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan 
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
+
+# HU08
+Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese 
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
+
+# HU09
+Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales
 ## Tareas
 * Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
 
