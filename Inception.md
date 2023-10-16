@@ -92,8 +92,21 @@ Como usuario visitante, deseo poder ver en detalle un álbum en la aplicación m
 * Diseñar una interfaz de usuario (UI) que muestre el detalle de un álbum de manera atractiva y fácil de navegar en dispositivos móviles Android.
 * Implementar la pantalla de detalle de un álbum utilizando Kotlin como lenguaje de programación.
 * Mostrar información detallada sobre el álbum seleccionado, incluyendo el nombre del álbum, el artista, la portada, la lista de canciones, la fecha de lanzamiento y una descripción.
-* Realizar pruebas unitarias exhaustivas para asegurarse de que la pantalla de detalle del álbum funcione correctamente.
+* Realizar pruebas unitarias para asegurarse de que la pantalla de detalle del álbum funcione correctamente.
 * Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones de la pantalla de detalle del álbum.
+
+# HU11
+
+Como coleccionista, quiero tener la capacidad de agregar tracks a un álbum en la aplicación móvil Android para actualizar y enriquecer mi catálogo de música. Esto debe ser una tarea sencilla y confiable. Se deben realizar pruebas exhaustivas en Kotlin para garantizar un funcionamiento sin problemas.
+
+## Tareas:
+* Diseñar una interfaz de usuario (UI) intuitiva que permita a los coleccionistas agregar tracks a un álbum de manera sencilla y eficiente en dispositivos móviles Android.
+* Asegurarse de que la navegación y la interacción con la lista de tracks sean fáciles de comprender y usar.
+* Implementar la funcionalidad para agregar tracks a un álbum utilizando Kotlin como lenguaje de programación.
+* Permitir a los coleccionistas buscar y seleccionar tracks desde una lista de canciones existentes o agregar nuevas canciones al catálogo.
+* Mostrar de manera clara la lista de tracks del álbum, permitiendo agregar tracks según sea necesario.
+* Realizar pruebas unitarias para asegurarse de que la funcionalidad de agregar tracks a un álbum funcione correctamente.
+* Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones de la funcionalidad de agregar tracks a un álbum.
 
 
 # Encuentros síncronos
