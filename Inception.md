@@ -71,5 +71,18 @@ Todos los lunes a las 7:00 pm
 # HU01
 ## Tareas
 
+# HU04
+
+Como usuario visitante, quiero poder navegar por el catálogo de álbumes en la aplicación móvil Android para poder examinar y seleccionar los álbumes que más me interesen. Esta funcionalidad debe ser fácil de usar y proporcionar una experiencia de usuario atractiva. Además, debe estar bien probada en Kotlin para garantizar un funcionamiento sin problemas.
+
+## Tareas
+* Realizar un diseño de interfaz de usuario (UI) atractivo y fácil de usar para la pantalla de catálogo de álbumes.
+* Asegurarse de que la navegación por la lista de álbumes sea intuitiva y eficiente para los usuarios de dispositivos móviles Android.
+* Implementar la pantalla de catálogo de álbumes utilizando Kotlin como lenguaje de programación.
+* Cargar y mostrar los álbumes disponibles en la pantalla de catálogo.
+* Implementar una funcionalidad de desplazamiento suave para permitir a los usuarios desplazarse a través de la lista de álbumes sin problemas.
+* Realizar pruebas unitarias para asegurarse de que la funcionalidad del catálogo de álbumes funcione correctamente.
+* Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones del catálogo de álbumes.
+
 # Encuentros síncronos
 ### [Semana_1](https://drive.google.com/file/d/1Ns1FlTjWl87533qwXhbOrEkn_ZwgKtkS/view?usp=sharing)
