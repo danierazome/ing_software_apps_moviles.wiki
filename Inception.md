@@ -173,6 +173,6 @@ Como coleccionista quiero agregar músicos a una banda para actualizar su inform
 
 * Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
-# Encuentros síncronos
-### [Semana_1](https://drive.google.com/file/d/1Ns1FlTjWl87533qwXhbOrEkn_ZwgKtkS/view?usp=sharing)
-### [Semana_2](https://drive.google.com/file/d/120-rhzd4xYqGe7qhfnYHHaqg4tRJoiQ3/view?usp=sharing)
+
+# Retrospectiva
+### [Retrospectiva](https://miro.com/app/board/uXjVNVfBg9s=/?share_link_id=497609174813)
