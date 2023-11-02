@@ -90,6 +90,18 @@ Como usuario visitante quiero visualizar un home al inicializar la app para pode
 
 * Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
+
+# HU03
+Como usuario coleccionista quiero visualizar un home al inicializar la app para poder navegar en esta
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
+
 # HU04
 
 Como usuario visitante, quiero poder navegar por el catálogo de álbumes en la aplicación móvil Android para poder examinar y seleccionar los álbumes que más me interesen. Esta funcionalidad debe ser fácil de usar y proporcionar una experiencia de usuario atractiva. Además, debe estar bien probada en Kotlin para garantizar un funcionamiento sin problemas.
@@ -126,6 +138,17 @@ Como usuario visitante quiero ver el listado de artistas para escoger lo que má
 
 * Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
+# HU07
+Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
+
 # HU08
 Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese 
 ## Tareas
@@ -148,6 +171,18 @@ Como usuario visitante quiero ver el detalle de un coleccionista para conocer su
 
 * Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
+# HU10
+
+Como coleccionista quiero agregar un álbum al listado para poder venderlo o intercambiarlo
+
+## Tareas
+* Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
+
+* Diseñar y desarrollar pruebas unitarias para el nuevo código  
+
+* Diseñar y ejecutar plan de pruebas para las nuevas funcionalidades agregadas a la aplicación 
+
+* Versionar y documentar nuevas funcionalidades agregadas a la aplicación 
 
 # HU11
 
