@@ -119,6 +119,8 @@ Se cuenta con cuatro ingenieros senior con una disponibilidad de 3 horas cada un
 |3. | Diseño y ejecución de pruebas unitarias para dispositivos móviles |
 |Disponibilidad | 3 horas |
 
+| Nombre | `Néstor Andrés Rodríguez García` |
+| -- | -- |
 |Cargo | Tester |
 |Experiencia |  |
 |1. | Conocimiento en Kotlin, Android, Jetpack |
