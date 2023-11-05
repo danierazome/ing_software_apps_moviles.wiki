@@ -119,6 +119,13 @@ Se cuenta con cuatro ingenieros senior con una disponibilidad de 3 horas cada un
 |3. | Diseño y ejecución de pruebas unitarias para dispositivos móviles |
 |Disponibilidad | 3 horas |
 
+|Cargo | Tester |
+|Experiencia |  |
+|1. | Conocimiento en Kotlin, Android, Jetpack |
+|2. | Diseño y ejecución de pruebas manuales en aplicaciones nativas Android |
+|3. | Diseño y ejecución de pruebas automatizadas de E2E con Espresso en aplicaciones nativas Android |
+|Disponibilidad | 3 horas |
+
 
 <br>
 
