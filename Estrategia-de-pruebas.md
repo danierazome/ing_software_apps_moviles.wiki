@@ -110,6 +110,16 @@ Se cuenta con cuatro ingenieros senior con una disponibilidad de 3 horas cada un
 |3. | Diseño y ejecución de pruebas automatizadas de E2E con Espresso en aplicaciones nativas Android |
 |Disponibilidad | 3 horas |
 
+| Nombre | `Juan Pablo Rodríguez Morales` |
+| -- | -- |
+|Cargo | Desarrollador Senior |
+|Experiencia |  |
+|1. | Conocimiento en Kotlin y programación web |
+|2. | Diseño y desarrollo de aplicaciones móviles y web |
+|3. | Diseño y ejecución de pruebas unitarias para dispositivos móviles |
+|Disponibilidad | 3 horas |
+
+
 <br>
 
 ## Recursos Computacionales 
@@ -117,7 +127,7 @@ Se cuenta con cuatro ingenieros senior con una disponibilidad de 3 horas cada un
 |Recurso | Ubicación | SO | Procesador | Ram | disponibilidad hrs/d |
 | -- | -- | -- | -- | -- | -- |
 | Maquina | Local | Linux-Ubuntu | Intel I3 – 10 gen | 8gb | 2 |
-|  |   |   |   |   |  |
+| Maquina | Local  | MacOS  | M1 |  16gb | 2 |
 |  |   |   |   |   |  |
 |  |   |   |   |   |  |
 
