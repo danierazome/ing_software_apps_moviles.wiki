@@ -266,3 +266,8 @@ No se cuentan con recursos para contratación de recurso humano
 
 **Evidenvias**
 1. [VIDEO](https://drive.google.com/file/d/1FYW2rbBGxMuAx6rhxd-UIH7s4Ax1Jgyo/view?usp=sharing)
+
+<br>
+
+### Los scripts se pueden encontrar en el codigo fuente en la carpeta androidTest
+![Screenshot_20231105_235220](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/be03bc8e-94f7-471e-b268-1935f1545a8b)
