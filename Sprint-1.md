@@ -54,3 +54,9 @@ Próxima Reunión:
 
 Se acordó realizar una próxima reunión para revisar el progreso y la preparación de la entrega a más tardar el día domingo 12 de Nobiembre.
 Fin de la Reunión.
+
+# Video de Funcionalidades desarrolladas para el Sprint1:
+
+https://github.com/danierazome/ing_software_apps_moviles/assets/124454549/57f57ad8-3d4b-4d4a-a764-75927856d019
+
+
