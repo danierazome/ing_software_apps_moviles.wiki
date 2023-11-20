@@ -294,3 +294,12 @@ https://github.com/danierazome/ing_software_apps_moviles/assets/124454549/d94801
 
 ### Los scripts se pueden encontrar en el codigo fuente en la carpeta androidTest
 ![Screenshot_20231105_235220](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/be03bc8e-94f7-471e-b268-1935f1545a8b)
+
+<br>
+
+# Pruebas  Manuales
+
+https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/c61937a4-7015-4e78-b668-c459f5d47c35
+
+
+
