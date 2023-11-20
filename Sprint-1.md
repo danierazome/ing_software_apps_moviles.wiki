@@ -8,7 +8,7 @@
 
 <br>
 
-# Video de Funcionalidades desarrolladas para el Sprint1:
+# Video App
 
 https://github.com/danierazome/ing_software_apps_moviles/assets/124454549/57f57ad8-3d4b-4d4a-a764-75927856d019
 
