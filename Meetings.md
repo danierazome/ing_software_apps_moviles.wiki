@@ -3,3 +3,4 @@
 ### [Semana_3](https://drive.google.com/file/d/1rc2v63ZA-z2pDxWJp8jP_4X0WwQHrHPb/view?usp=sharing)
 ### [Semana_4](https://github.com/danierazome/ing_software_apps_moviles/files/13329311/ACTA_REUNION_SEMANA_4.docx)
 ### [Semana 5](https://github.com/danierazome/ing_software_apps_moviles/files/13329316/ACTA_REUNION_SEMANA_5.1.docx)
+### [Semana 6](https://github.com/danierazome/ing_software_apps_moviles/files/13405406/ACTA.DE.REUNION.Semana.6.pdf)
