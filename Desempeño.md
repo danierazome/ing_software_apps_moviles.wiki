@@ -30,6 +30,14 @@ _Intefaz para acceder a la base de datos_
 
 <br>
 
+## Coroutines
+Corutinas son implementadas nivel ViewModel con el fin de ejecutar el proceso de busqueda de información del servidor, base de datos local o cache en un hilo secundario
+
+![image](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/82c39307-b5b5-441c-99c7-992364600f6d)
+
+
+
+<br>
 
 # Perfilamiento
 
