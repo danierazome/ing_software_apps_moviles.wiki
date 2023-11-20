@@ -8,9 +8,9 @@ tura aplicación Android
 ón aplicación Android
 
 
-# Modelo de cl
+# Modelo de clases de la aplicación Android
 ![ConceptualModel](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/3b0a8fec-c2db-44c9-8958-fc006a819c8b)
-ases de la aplicación Android
+
 
 
 
