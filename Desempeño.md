@@ -69,3 +69,17 @@ Al momento de cargar el album por segunda vez, cuando este es traido del ambient
 
 ![image](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/fd6a3046-4079-410a-872b-6653fb37eef9)
 
+_Imagen 1_
+
+<br>
+
+Se observa que en el mayor pico de consumo de CPU se da porque hay multiples hilos obteniendo images de internet (Imagen 2) 
+
+![image](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/45854318-ec23-4764-aa11-94d6d43da524)
+
+_Imagen 2_
+
+<br>
+
+
+
