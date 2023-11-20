@@ -267,6 +267,29 @@ No se cuentan con recursos para contratación de recurso humano
 **Evidenvias**
 1. [VIDEO](https://drive.google.com/file/d/1FYW2rbBGxMuAx6rhxd-UIH7s4Ax1Jgyo/view?usp=sharing)
 
+## Escenario 5
+
+**Descripción:** Ingresar como usuario de tipo visitante y acceder a la pestaña de Artistas. 
+
+**Oráculo:** Positivo 
+
+**Resultado esperado:** El usuario al ingresar al aplicativo como Visitante podrá ingresar a la pestaña Artistas y se mostrara el contenido de la pestaña.
+
+**Pasos:** 
+
+1. Abrir el aplicativo 
+
+2. Tap en el botón “SOY UN VISITANTE” 
+
+3. Tap en el "Artists" 
+
+4. Validar contenido de la vista.
+
+**Evidenvias**
+1. 
+
+https://github.com/danierazome/ing_software_apps_moviles/assets/124454549/d94801a4-daef-43ef-8cc3-443899090f5d
+
 <br>
 
 ### Los scripts se pueden encontrar en el codigo fuente en la carpeta androidTest
