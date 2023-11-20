@@ -56,4 +56,16 @@ Se puede observar que en la version 1.0 el consumo de recursos fue alto al momen
 
 
 # Perfilamiento para App V2.0 implementado **Room**
+Para realizar el pefilamiento se realizo el siguiente flujo
+
+1. Ingresar como visitante
+2. Cargar el home
+3. Cargar la pantalla de albums
+4. Cargar la pantalla el album 01
+5. Cerrar la pantalla del album 01
+6. Cargar la pantalla el album 01
+
+Al momento de cargar el album por segunda vez, cuando este es traido del ambiente local la pantalla se rederiza mucho mas rapido y ademas si el disposivo pierde conección a internet el album se carga de igual forma.
+
+![image](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/fd6a3046-4079-410a-872b-6653fb37eef9)
 
