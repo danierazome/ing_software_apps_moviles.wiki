@@ -1,11 +1,17 @@
-# Arquitectura aplicación Android
-![software_app_moviles](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/c5faf702-c309-4771-a7ad-bfe35232cb25)
+# Arquitec
+![software_app_moviles-ARQ-01](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/1817df73-f6bd-4037-bbcd-e46a385314e6)
+tura aplicación Android
 
-# Modularización aplicación Android
-![software_app_moviles-MOD](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/2a9ff2c1-b1ce-4a41-9eb8-2d84dd14de2e)
 
-# Modelo de clases de la aplicación Android
-![class-diagram](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/72c127a0-adc7-445e-b2fd-da797c83e694)
+# Modularizaci
+![software_app_moviles-MOD (2)](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/641305ce-e792-439e-ba7f-5090d3c71dce)
+ón aplicación Android
+
+
+# Modelo de cl
+![ConceptualModel](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/3b0a8fec-c2db-44c9-8958-fc006a819c8b)
+ases de la aplicación Android
+
 
 
 # Modelo GUI
