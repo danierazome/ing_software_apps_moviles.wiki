@@ -4,3 +4,4 @@
 ### [Semana_4](https://github.com/danierazome/ing_software_apps_moviles/files/13329311/ACTA_REUNION_SEMANA_4.docx)
 ### [Semana 5](https://github.com/danierazome/ing_software_apps_moviles/files/13329316/ACTA_REUNION_SEMANA_5.1.docx)
 ### [Semana 6](https://github.com/danierazome/ing_software_apps_moviles/files/13405406/ACTA.DE.REUNION.Semana.6.pdf)
+### [Semana 7](https://github.com/danierazome/ing_software_apps_moviles/files/13468121/ACTA_REUNION_SEMANA_7.docx)
