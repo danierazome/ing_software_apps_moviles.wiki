@@ -1,8 +1,5 @@
 # Iteración 1
 [Retrospectiva](https://miro.com/app/board/uXjVNVfBg9s=/?share_link_id=497609174813)
 
-# Semana 7
-
-Board de retrospectiva de la semana 7
-
-![image](https://github.com/danierazome/ing_software_apps_moviles/assets/98429879/510d7efd-b19c-4c69-9572-415849bcfaad)
+# Iteración 2
+![Retrospectiva](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/b5636862-1251-4a07-a225-6cbbde753a6f)
