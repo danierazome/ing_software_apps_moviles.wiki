@@ -66,7 +66,7 @@ Todos los lunes a las 7:00 pm
 | HU09  |  Consultar la información detallada de coleccionista  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Juan Pablo Rodríguez Morales |  3 |
 | HU10  |  Crear un álbum  | Como coleccionista quiero agregar un álbum al listado para poder venderlo o intercambiarlo | Néstor Rodríguez |  5 |
 | HU11  |  Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Santiago Sierra Rassa |  5 |
-| HU12  |  Agregar musicos a una banda  | Como coleccionista quiero agregar musicos a una banda para actualizar su información | Daniel Erazo |  5 |
+| HU12  |  Crear premios  | Como coleccionista quiero poder agregar nuevo premios para poder asociarlos a los artistas | Daniel Erazo |  5 |
 
 # HU01
 Como usuario quiero seleccionar con que tipo de usuario quiero ingresar a la app para obtener funcionalidades especificas para cada tipo usuario 
@@ -198,7 +198,7 @@ Como coleccionista, quiero tener la capacidad de agregar tracks a un álbum en l
 * Mantener documentación detallada de diseño, desarrollo y pruebas para facilitar la gestión y futuras actualizaciones de la funcionalidad de agregar tracks a un álbum.
 
 # HU12
-Como coleccionista quiero agregar músicos a una banda para actualizar su información  
+Como coleccionista quiero poder agregar nuevo premios para poder asociarlos a los artistas
 ## Tareas
 * Diseñar y desarrollar vistas, modelos y vistas de modelos requeridos para la HU 
 
