@@ -285,19 +285,75 @@ No se cuentan con recursos para contratación de recurso humano
 
 4. Validar contenido de la vista.
 
-**Evidenvias**
-1. 
 
-https://github.com/danierazome/ing_software_apps_moviles/assets/124454549/d94801a4-daef-43ef-8cc3-443899090f5d
+## Escenario 6
+
+**Descripción:** Ingresar como usuario de tipo visitante y acceder al ménu Albums. 
+
+**Oráculo:** Positivo 
+
+**Resultado esperado:** El usuario al ingresar al aplicativo como Visitante podrá ingresar al ménu de albums y podrá visualizar al menos un album.
+
+**Pasos:** 
+
+1. Abrir el aplicativo 
+
+2. Tap en el botón “SOY UN VISITANTE” 
+
+3. Tap en "Albums" 
+
+4. Validar la presencia de un album.
+
+
+## Escenario 7
+
+**Descripción:** Ingresar como usuario de tipo coleccionista y acceder al ménu Albums. 
+
+**Oráculo:** Positivo 
+
+**Resultado esperado:** El usuario al ingresar al aplicativo como Coleccionista podrá ingresar al ménu de albums y podrá visualizar al menos un album.
+
+**Pasos:** 
+
+1. Abrir el aplicativo 
+
+2. Tap en el botón “SOY UN COLECCIONISTA” 
+
+3. Tap en "Albums" 
+
+4. Validar la presencia de un album.
+
+
+## Escenario 8
+
+**Descripción:** Ingresar como usuario de tipo coleccionista y acceder al ménu Prize. 
+
+**Oráculo:** Positivo 
+
+**Resultado esperado:** El usuario al ingresar al aplicativo como Coleccionista podrá ingresar al ménu de Prize y podrá ingresar valores a los campos: Nombre, Descripción y organización.
+
+**Pasos:** 
+
+1. Abrir el aplicativo 
+
+2. Tap en el botón “SOY UN COLECCIONISTA” 
+
+3. Tap en "Prize" 
+
+4. Ingresar valores a los campos: Nombre, Descripción y organización
+
 
 <br>
 
-### Los scripts se pueden encontrar en el codigo fuente en la carpeta androidTest
+### Pruebas automatizadas
+
+**Los scripts se pueden encontrar en el codigo fuente en la carpeta androidTest**
+
 ![Screenshot_20231105_235220](https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/be03bc8e-94f7-471e-b268-1935f1545a8b)
 
 <br>
 
-# Pruebas  Manuales
+# Pruebas  Manuales: Iteración 2
 
 https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/c61937a4-7015-4e78-b668-c459f5d47c35
 
