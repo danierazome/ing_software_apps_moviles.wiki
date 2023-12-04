@@ -357,5 +357,18 @@ No se cuentan con recursos para contratación de recurso humano
 
 https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/c61937a4-7015-4e78-b668-c459f5d47c35
 
+# Pruebas  Manuales: Iteración 3
+
+https://github.com/danierazome/ing_software_apps_moviles/assets/124007154/22121ac4-2688-4fc0-9d1e-8351df833cd2
+
+
+
+
+
+
+
+
+
+
 
 
