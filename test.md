@@ -40,5 +40,81 @@
 
 | Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo |
 | ---                                                                                  |
-| Cada instancia de una aplicación será ejecutada como un proceso en el sistema de operativo el cual tendrá disponible un Core para realizar procesamientos. Con el fin de aumentar la cantidad de peticiones que una instancia de una aplicación puede atender en paralelo se crean dos Threads por Core dando la posibilidad de ejecutar más tareas de forma simultánea sacando provecho de toda la unidad de procesamiento asignada.   
+| Cada instancia de una aplicación será ejecutada como un proceso en el sistema de operativo el cual tendrá disponible un Core para realizar procesamientos. Con el fin de aumentar la cantidad de peticiones que una instancia de una aplicación puede atender en paralelo se crean dos Threads por Core dando la posibilidad de ejecutar más tareas de forma simultánea sacando provecho de toda la unidad de procesamiento asignada. |
 
+
+-----------------
+
+| Version       | 1.0.0                                 |
+| ---           | ---                                   |
+| Id            | ABCall                                |
+| Proyecto      | ABCall                                |
+| Elaboración   | Daniel Erazo                          |
+| Vista         | Información                           |
+| Modelo        | Información                           |
+ 
+<br>
+
+| Tácticas de arquitectura utilizadas para favorecer la latencia |
+| ---                                                            |
+| Caching                                                        | 
+
+
+<br>
+
+| Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo |
+| ---                                                                                  |
+|La autenticación y autorización son procesos que se deben llevar a cabo cada vez que una petición del exterior solicita el uso de un recurso del sistema con el fin de garantizar la confidencialidad e integridad de la información. Debido a que estos procesos se deben llevar a cabo en todas las peticiones y se requiere de acceso a un sistema de almacenamiento se decidió la integración de una base de datos en memoria para este el flujo de autenticación y autorización con el fin de disminuir la latencia que es paso agrega a las peticiones.    |
+
+
+---------
+
+| Version       | 1.0.0                                 |
+| ---           | ---                                   |
+| Id            | ABCall                                |
+| Proyecto      | ABCall                                |
+| Elaboración   | Daniel Erazo                          |
+| Vista         | Despliegue                            |
+| Modelo        | Despliegue                            |
+ 
+<br>
+
+| Tácticas de arquitectura utilizadas para favorecer la latencia |
+| ---                                                            |
+| Priorizar eventos                                              | 
+
+
+<br>
+
+| Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo |
+| ---                                                                                  |
+|Dado que la compañía quiere priorizar el procesamiento de solicitudes de clientes que cumplan con ciertos requisitos se crean dos tópicos donde el destinado para atender las solicitudes de los usuarios importantes para los clientes de la compañía tendrán asignadas más particiones lo que dado la arquitectura de Kafka permite asignar un consumer por particion teniendo así más recursos para procesar las solicitudes de los usuarios importantes.    |
+
+
+--------- PATRONES DE DISEÑA
+
+| Version       | 1.0.0                                 |
+| ---           | ---                                   |
+| Id            | ABCall                                |
+| Proyecto      | ABCall                                |
+| Elaboración   | Daniel Erazo                          |
+| Vista         | Funcional                             |
+| Modelo        | Componentes                           |
+ 
+<br>
+
+| Patrones de arquitectura utilizadas para favorecer la latencia |
+| ---                                                            |
+| CQRS (Command Query responsabily segregation)                  | 
+| Partición de tablas                                            |
+
+<br>
+
+| Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo |
+| ---                                                                                  |
+| El core de la compañía se encuentra en los procesamientos realizados por el componente PQR y la información de la base de datos asignada a este. Por este motivo, se aplica el patrón CQRS con el fin de asignar las funciones de CREAR, ACTUALIZAR Y BORRAR y mantener sincronizada la base de datos de lectura la cual tiene la responsabilidad de atender todos los requerimientos de lectura del componente PQR. Aplicando este patrón se disminuye especialmente los tiempos de consulta de información dado que las operaciones DML eventualmente puede llegar a causar degradación en los tiempos de respuesta de la base de datos. 
+
+Se aplica el patrón de particion de tablas con el fin de asegurar la confidencialidad e integridad de la información creando subtablas por usuario. Esto afecta directamente también la latencia de las consultas, dado que la indexación y búsqueda de información en tablas más pequeñas es más eficiente para el DMS (Database Management System)   |
+
+
+---------
